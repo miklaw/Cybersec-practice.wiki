@@ -43,6 +43,16 @@ Name the shortcut and click **Finish**.
 
 <img width="612" height="453" alt="Screenshot 2026-01-02 165013" src="https://github.com/user-attachments/assets/938158ab-9115-4aa8-8910-792407cfe8c9" />
 
+Right-click the shortcut you just created, and click **Properties**.
+
+<img width="362" height="507" alt="Screenshot 2026-01-02 171050" src="https://github.com/user-attachments/assets/b0a3c577-57bd-4e00-956a-576c91b4329a" />
+
+Click the **Advanced **button on the shortcut's Properties.
+
+<img width="402" height="524" alt="Screenshot 2026-01-02 171439" src="https://github.com/user-attachments/assets/278df990-fd09-4891-bbe2-1b5ba4a0849f" />
+
+Place a check in the **Run as administrator** box and click **OK** to close Advanced Properties, then click **OK** to close the shortcut properties.
+
 Your environment is now set up and ready to use, but you should take a snapshot of the virtual machine so that you can easily restore the computer's state to run a new practice session.  Here is how you can start:
 In VMWare Workstation, click **VM**, point to **Snapshot**, and click **Take Snapshot**.
 
