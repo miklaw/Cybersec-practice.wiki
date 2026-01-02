@@ -26,32 +26,17 @@ The zip files that are being downloaded can take a while to download (Programs a
 
 <img width="581" height="573" alt="Screenshot 2026-01-02 151838" src="https://github.com/user-attachments/assets/2817f915-75ad-487a-a40b-1be3f1dab319" />
 
-Close the Cybersecurity Training Dashboard window and launch the script from the command prompt again.  As long as the command prompt is the active window, you can press the up arrow on your keyboard to bring up the last command typed.  The default config file has been created this time, so you do not see an error in the command prompt window. You will also see items on the Scripts tab if everything.
+Close the Cybersecurity Training Dashboard window and launch the script from the command prompt again.  As long as the command prompt is the active window, you can press the up arrow on your keyboard to bring up the last command typed.  The default config file has been created this time, so you do not see an error in the command prompt window. You will also see items on the Scripts tab if everything downloaded correctly.
 
-<img width="1234" height="635" alt="Screenshot 2026-01-02 152644" src="https://github.com/user-attachments/assets/eb7672ee-6ab7-4e76-9b6f-f11a29930876" />
+<img width="585" height="576" alt="Screenshot 2026-01-02 185347" src="https://github.com/user-attachments/assets/7b8fb6e7-bdeb-4929-823e-03e98702009b" />
 
-Now create a Desktop shortcut to allow you to run the script.  Right-click the Desktop, point to **New**, and click **Shortcut**.
+On the Scripts tab, click Run Cybersec Prerequisites.ps1 to install some required software.  A Powershell window will open prompting you to install the nuget provider.  Press **Enter**. and you will see some powershell modules install and the window will close automatically.
 
-<img width="479" height="417" alt="Screenshot 2026-01-02 164443" src="https://github.com/user-attachments/assets/dacf9498-1278-4c1e-b409-22c8a0ebd9dc" />
+<img width="1218" height="337" alt="Screenshot 2026-01-02 185714" src="https://github.com/user-attachments/assets/1651b032-913f-4202-a25e-7c328a1fbf71" />
 
-In the **Type the location of the item:** box enter the command below and click **Next**.
-powershell.exe -windowstyle hidden -executionpolicy bypass "c:\temp\start.ps1" 
+You should now see a desktop shortcut called Cybersec Practice that can be used to launch the Script.
 
-<img width="614" height="451" alt="Screenshot 2026-01-02 170155" src="https://github.com/user-attachments/assets/895d08b2-98cf-4615-91fe-134e1d58381d" />
-
-Name the shortcut and click **Finish**.
-
-<img width="612" height="453" alt="Screenshot 2026-01-02 165013" src="https://github.com/user-attachments/assets/938158ab-9115-4aa8-8910-792407cfe8c9" />
-
-Right-click the shortcut you just created, and click **Properties**.
-
-<img width="362" height="507" alt="Screenshot 2026-01-02 171050" src="https://github.com/user-attachments/assets/b0a3c577-57bd-4e00-956a-576c91b4329a" />
-
-Click the **Advanced **button on the shortcut's Properties.
-
-<img width="402" height="524" alt="Screenshot 2026-01-02 171439" src="https://github.com/user-attachments/assets/278df990-fd09-4891-bbe2-1b5ba4a0849f" />
-
-Place a check in the **Run as administrator** box and click **OK** to close Advanced Properties, then click **OK** to close the shortcut properties.
+<img width="82" height="91" alt="Screenshot 2026-01-02 191034" src="https://github.com/user-attachments/assets/62cebc60-dbaf-45e5-961c-e9baf2a6bed7" />
 
 Your environment is now set up and ready to use, but you should take a snapshot of the virtual machine so that you can easily restore the computer's state to run a new practice session.  Here is how you can start:
 In VMWare Workstation, click **VM**, point to **Snapshot**, and click **Take Snapshot**.
