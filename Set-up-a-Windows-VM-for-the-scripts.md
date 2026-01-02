@@ -22,4 +22,25 @@ Click the **Updates** tab, put checkmarks in all of the boxes and click **Downlo
 
 <img width="589" height="536" alt="Screenshot 2026-01-02 133716" src="https://github.com/user-attachments/assets/f530887d-0ce7-417e-b352-b5561ea55c41" />
 
+The zip files that are being downloaded can take a while to download (Programs and Malware are quite large). The Cybersecurity Training Dashboard may appear to be non-responsive for several minutes, but just be patient and wait for and Update Complete popup.  Click **OK**.
 
+<img width="581" height="573" alt="Screenshot 2026-01-02 151838" src="https://github.com/user-attachments/assets/2817f915-75ad-487a-a40b-1be3f1dab319" />
+
+Close the Cybersecurity Training Dashboard window and launch the script from the command prompt again.  as long as the command prompt is the active window, you can press the up arrow on your keyboard to bring up the last command typed.  The default config file has been created this time, so you do not see an error in the command prompt window. You will also see items on the Scripts tab if everything.
+
+<img width="1234" height="635" alt="Screenshot 2026-01-02 152644" src="https://github.com/user-attachments/assets/eb7672ee-6ab7-4e76-9b6f-f11a29930876" />
+
+Your environment is now set up and ready to use now, but you should take a snapshot of the virtual machine so that you can easily restore the computer's state to run a new practice session.  Here is how you can start:
+In VMWare Workstation, click **VM**, point to **Snapshot**, and click **Take Snapshot**.
+
+<img width="659" height="359" alt="Screenshot 2026-01-02 153541" src="https://github.com/user-attachments/assets/7486f3de-78e9-4f85-a40c-99f38b2a4d61" />
+
+Name your snapshot something that makes sense to you and click **Take Snapshot**.
+
+<img width="371" height="236" alt="Screenshot 2026-01-02 153855" src="https://github.com/user-attachments/assets/a73fb4c6-12ff-486a-bba7-2d7ea11844be" />
+
+You can now use the script to practice, and you can restore to this state by clicking **VM**, point to **Snapshot** and click **Revert to Snapshot**.
+
+<img width="807" height="358" alt="Screenshot 2026-01-02 154357" src="https://github.com/user-attachments/assets/e4d51deb-ce0c-4b62-8935-6186b92fcd3c" />
+
+If you update any scripts using the **Updates** tab, you should create a new snapshot.
