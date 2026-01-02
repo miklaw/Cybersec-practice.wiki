@@ -26,11 +26,24 @@ The zip files that are being downloaded can take a while to download (Programs a
 
 <img width="581" height="573" alt="Screenshot 2026-01-02 151838" src="https://github.com/user-attachments/assets/2817f915-75ad-487a-a40b-1be3f1dab319" />
 
-Close the Cybersecurity Training Dashboard window and launch the script from the command prompt again.  as long as the command prompt is the active window, you can press the up arrow on your keyboard to bring up the last command typed.  The default config file has been created this time, so you do not see an error in the command prompt window. You will also see items on the Scripts tab if everything.
+Close the Cybersecurity Training Dashboard window and launch the script from the command prompt again.  As long as the command prompt is the active window, you can press the up arrow on your keyboard to bring up the last command typed.  The default config file has been created this time, so you do not see an error in the command prompt window. You will also see items on the Scripts tab if everything.
 
 <img width="1234" height="635" alt="Screenshot 2026-01-02 152644" src="https://github.com/user-attachments/assets/eb7672ee-6ab7-4e76-9b6f-f11a29930876" />
 
-Your environment is now set up and ready to use now, but you should take a snapshot of the virtual machine so that you can easily restore the computer's state to run a new practice session.  Here is how you can start:
+Now create a Desktop shortcut to allow you to run the script.  Right-click the Desktop, point to **New**, and click **Shortcut**.
+
+<img width="479" height="417" alt="Screenshot 2026-01-02 164443" src="https://github.com/user-attachments/assets/dacf9498-1278-4c1e-b409-22c8a0ebd9dc" />
+
+In the **Type the location of the item:** box enter the command below and click **Next**.
+powershell.exe -windowstyle hidden -executionpolicy bypass "c:\temp\start.ps1" 
+
+<img width="614" height="451" alt="Screenshot 2026-01-02 170155" src="https://github.com/user-attachments/assets/895d08b2-98cf-4615-91fe-134e1d58381d" />
+
+Name the shortcut and click **Finish**.
+
+<img width="612" height="453" alt="Screenshot 2026-01-02 165013" src="https://github.com/user-attachments/assets/938158ab-9115-4aa8-8910-792407cfe8c9" />
+
+Your environment is now set up and ready to use, but you should take a snapshot of the virtual machine so that you can easily restore the computer's state to run a new practice session.  Here is how you can start:
 In VMWare Workstation, click **VM**, point to **Snapshot**, and click **Take Snapshot**.
 
 <img width="659" height="359" alt="Screenshot 2026-01-02 153541" src="https://github.com/user-attachments/assets/7486f3de-78e9-4f85-a40c-99f38b2a4d61" />
