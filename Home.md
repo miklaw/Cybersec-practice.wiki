@@ -11,7 +11,11 @@ The instructions provided to create and configure Virtual Machines are written w
 With all of that said, please have fun with the puzzles that are created by these scripts.
 
 Step 1. Create your [Windows VM](https://github.com/miklaw/Cybersec-practice/wiki/Windows-VM-Creation-with-VMWare-Workstation.)
+
 Step 2. Configure your [Windows VM](https://github.com/miklaw/Cybersec-practice/wiki/Set-up-a-Windows-VM-for-the-scripts)
+
 Step 3. (Optional) Set your [Config](https://github.com/miklaw/Cybersec-practice/wiki/Config-settings) difficulty 
-Step 4. Solve the puzzle
+
+Step 4. Solve the [Puzzle](https://github.com/miklaw/Cybersec-practice/wiki/Running-a-Practice-Scenario).
+
 Step 5. Do it again with new random setup.
