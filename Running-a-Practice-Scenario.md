@@ -16,3 +16,16 @@ Once the setup is complete, you will see a popup message stating that the Setup 
 
 <img width="188" height="150" alt="Screenshot 2026-01-02 172721" src="https://github.com/user-attachments/assets/58c45031-170c-4675-ae10-5b389dce8b68" />
 
+You will see a README file on the desktop.  Open it to get information about the scenario setup.  It has information about authorized users, groups, programs, and security policy settings that need to be configured.  It is up to you to ensure that unauthorized items are removed, basic security problems are corrected, and that authorized users, groups, and software are not removed.
+
+<img width="1538" height="834" alt="Screenshot 2026-01-03 105502" src="https://github.com/user-attachments/assets/f7562618-bf4b-40a1-af5a-c5c5660b2407" />
+
+Do as much as possible, and then you can click **Run Open Scorecard.ps1** on the Cybersecurity Training Dashboard. To see how much you have done, and what is left to do. 
+Items that are marked in red or start with [X] mean that the item should have been removed.
+You will see your Completed Total Score at the bottom of the Security scorecard.  You can close that window, try to find what you missed and check your score again.
+
+<img width="986" height="693" alt="Screenshot 2026-01-03 110826" src="https://github.com/user-attachments/assets/679d2d1c-766c-49a1-a9cb-46a2f1f8f7ad" />
+
+
+
+
