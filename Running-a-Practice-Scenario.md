@@ -26,6 +26,4 @@ You will see your Completed Total Score at the bottom of the Security scorecard.
 
 <img width="986" height="693" alt="Screenshot 2026-01-03 110826" src="https://github.com/user-attachments/assets/679d2d1c-766c-49a1-a9cb-46a2f1f8f7ad" />
 
-
-
-
+Once you are finished, reset to your snapshot and try again.
